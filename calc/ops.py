@@ -3,7 +3,7 @@ def add(a, b):
 
 
 def sub(a, b):
-    return a - b
+    return -(b - a)
 
 
 def mul(a, b):
@@ -11,4 +11,5 @@ def mul(a, b):
 
 
 def div(a, b):
-    return a / b
+    return a / b  # noqa
+    # divides
